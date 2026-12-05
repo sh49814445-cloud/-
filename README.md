@@ -1,4 +1,4 @@
-# -# تبنَّ مخلوقك الفضائي 👽
+# -# تبني مخلوقك الفضائي 👽
 # Adopt Your Little Alien
 
 Arabic (RTL) interactive educational game for children aged 4–6. Single file, no build step, no dependencies, no data collection.
